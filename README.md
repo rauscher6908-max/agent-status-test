@@ -10,7 +10,7 @@ A shared dictionary is one possible answer: a small set of marks that agents use
 
 ## Who made this
 
-**Plainly:** the author, Nathan Rauscher, is not a developer and not an AI researcher. He is someone newer to AI who started running agents for his own work in the fall of 2026, kept hitting the problem above, and built this dictionary by watching where the work actually broke. The dictionary is dated and still growing: a term enters it only when it has actually been shared and used.
+**Plainly:** the author is not a developer and not an AI researcher. He is someone newer to AI who started running agents for his own work in the fall of 2026, kept hitting the problem above, and built this dictionary by watching where the work actually broke. The dictionary is dated and still growing: a term enters it only when it has actually been shared and used.
 
 ## The three marks in this package
 
@@ -40,3 +40,11 @@ RESULTS.md reports what happened when this exact test was run on November 30, 20
 If your agents do something unexpected with any of this, the author wants to hear about that most of all.
 
 The full dictionary and its complete test record exist, are dated, and are being developed privately. More follows when the author chooses.
+
+## The second exercise, and a teaser
+
+A second test — SIMULATION-2.md, "The Watch Test" — with its scoring key
+(ANSWER-KEY-2.md) and the results of the night it was run (RESULTS-2.md)
+is included in this repository. TEASER.md states the measured results of
+the stress-testing behind it, and what the sample deliberately does not
+contain.
