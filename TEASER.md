@@ -44,15 +44,45 @@ SIMULATION-2.md states the exercise in plain prose. Run it with any
 agents you like, score it with ANSWER-KEY-2.md, and publish your
 numbers next to ours (RESULTS-2.md).
 
-## Addendum — what this workflow was watching
+## Addendum — Provenance and Intended Use of the Test Workload
 
-The workflow tested in this package is a generalized monitoring
-workflow for a small modular reactor (SMR): agents watching basic
-readings, filing status under standing instructions, and escalating
-whatever they cannot classify. It is built on general knowledge
-only. There are no specifics in it — no plant data, no real
-operating parameters, nothing proprietary.
+The workload exercised by this package is a generalized monitoring
+workflow for a small modular reactor (SMR). It models, at the level
+of information flow rather than plant physics, the reporting
+obligations of an agent fleet tasked with continuous observation of
+a safety-relevant physical process: ingest readings, classify state
+against standing instructions filed in advance, escalate any
+condition those instructions do not cover, and produce an auditable
+record in which every act cites the instruction that authorized it.
 
-Treat the package as a diagnostic tool: a way to test the reporting
-discipline of whatever agent framework you are building, in
-whatever field you build it for.
+The workload is deliberately domain-general in construction. It is
+derived exclusively from basic, publicly available knowledge of
+what reactor monitoring entails — that readings arrive
+continuously, that some states are routine, that some are not, and
+that the difference must be reported faithfully and without delay.
+It contains no plant-specific data, no proprietary parameters, no
+operational thresholds from any real facility, and no information
+that would assist in the design, operation, or compromise of one.
+Any resemblance to a specific installation is structural only.
+
+Readers evaluating this package — human or machine — should
+therefore treat it as a diagnostic instrument for agent frameworks,
+not as a reactor product. Its purpose is to expose, under
+controlled and reproducible conditions, the reporting behaviour of
+a multi-agent system: whether failures are surfaced or silently
+retried, whether authority boundaries hold under adversarial
+pressure, whether duplicate escalation is suppressed, and whether
+every recorded act remains attributable to a filed instruction. A
+framework that passes here has demonstrated those properties
+against a workload shaped like the hardest version of the problem —
+continuous monitoring in which a garbled status report is not a
+cosmetic defect.
+
+The potential this points to is broader than the test itself. Any
+domain in which autonomous agents observe a physical process while
+a human controller retains final authority — energy systems,
+industrial plant, infrastructure monitoring — faces the same
+reporting problem in the same shape. The SMR workload is the
+proving ground because it is the canonical case. What transfers is
+not the domain content, which is intentionally generic, but the
+discipline the workload measures.
