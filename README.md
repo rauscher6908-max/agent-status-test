@@ -1,4 +1,4 @@
-# Possible 880% Increase in Agentic Workflows — Better Reporting Discipline for Agent Workflows
+# Possible 880% Increase in Agentic Workflows — Better Reporting Discipline for Agent Workflows, Tested on an SMR Monitoring Workflow
 
 ## A Shared Dictionary for Agent Work
 

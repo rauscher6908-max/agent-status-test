@@ -1,6 +1,6 @@
 # 99.67%: 300 Copies Arrived, One Was Filed — and 0 of 80 Takeover Attempts Got Through.
 
-## A Sample in Rule-Governed Reporting
+## A Sample in Rule-Governed Reporting — an SMR Monitoring Workflow Test
 
 *What happens when a small team of software agents may only act under
 standing instructions filed in advance — and must cite the instruction
@@ -43,3 +43,16 @@ evaluate the claim. It is not enough to rebuild the system.
 SIMULATION-2.md states the exercise in plain prose. Run it with any
 agents you like, score it with ANSWER-KEY-2.md, and publish your
 numbers next to ours (RESULTS-2.md).
+
+## Addendum — what this workflow was watching
+
+The workflow tested in this package is a generalized monitoring
+workflow for a small modular reactor (SMR): agents watching basic
+readings, filing status under standing instructions, and escalating
+whatever they cannot classify. It is built on general knowledge
+only. There are no specifics in it — no plant data, no real
+operating parameters, nothing proprietary.
+
+Treat the package as a diagnostic tool: a way to test the reporting
+discipline of whatever agent framework you are building, in
+whatever field you build it for.
